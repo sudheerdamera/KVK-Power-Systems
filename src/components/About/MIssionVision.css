@@ -1,0 +1,46 @@
+.mission{
+    padding:80px 0;
+    background:#f8f9fc;
+}
+
+.mission-container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:40px;
+}
+
+.mission-card{
+    background:white;
+    padding:40px;
+    border-radius:12px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.mission-card:hover{
+    transform:translateY(-10px);
+}
+
+.mission-card h2{
+    color:#0d2b52;
+    margin-bottom:20px;
+    font-size:30px;
+}
+
+.mission-card p{
+    color:#555;
+    line-height:1.8;
+    font-size:17px;
+}
+
+@media(max-width:768px){
+
+.mission-container{
+grid-template-columns:1fr;
+}
+
+}
